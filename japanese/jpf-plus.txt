@@ -2,7 +2,7 @@
 ! Expires: 4 days
 ! Homepage: https://github.com/Yuki2718/adblock2
 ! Licence: https://github.com/Yuki2718/adblock2/blob/main/LICENSE.md
-! Version: 20261102
+! Version: 20261207
 
 ! ---------- Ads general ----------
 -960x60.gif|$image,third-party,domain=~edu|~gov|~jp
@@ -175,6 +175,7 @@ asukiaaa.blogspot.com###Image3
 atdiary.jp,edit-anything.com##.header_adsense
 atsum.in##.amazon-link-box
 babl.tech##.wp-block-my-blocks-insert-google-ads
+babynames.jp##.pr_box
 banner-hiroba.com##.banner.cf > div.banner_box:has(> .adsbygoogle)
 banner-hiroba.com##.banner.cf > span.banner_box
 banner-hiroba.com,fortune.auone.jp##.adsense

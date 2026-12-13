@@ -2,7 +2,7 @@
 ! Expires: 4 days
 ! Homepage: https://github.com/Yuki2718/adblock2
 ! Licence: https://github.com/Yuki2718/adblock2/blob/main/LICENSE.md
-! Version: 20261207
+! Version: 20261213
 
 ! ---------- Ads general ----------
 /^https:\/\/[a-z]{10,14}\.cam\/[%\*=\?_0-9a-zA-Z]{1000,}$/$xhr,3p
@@ -28,7 +28,7 @@
 ! ---------- Cosmetic general ----------
 !#if env_mobile
 *###WIX_ADS
-~job.inshokuten.com,~kurukura.jp,~netmile.co.jp,*##.ad-area:not(.text-ad)
+~job.inshokuten.com,~kurukura.jp,~netmile.co.jp,*##.ad-area:not(.ad-box, .text-ad)
 *##.adPost
 *##.amp-ad
 *##.adWidget
@@ -110,7 +110,6 @@ cined.com###right-widget-b-ads_widget-26
 cined.com###right-widget-c-ads_widget-24
 cined.com###right-widget-d-ads_widget-37
 cined.com###right-widget-top-ads_widget-21
-city.living.jp,livedoor.com##.ad-box:not(#ad-banner):not(:empty)
 cnet.com###ad_large
 cnet.com##.right-ad-block
 cnn.co.jp###ad-large-header

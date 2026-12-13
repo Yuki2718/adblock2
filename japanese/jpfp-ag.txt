@@ -2,7 +2,7 @@
 ! Expires: 4 days
 ! Homepage: https://github.com/Yuki2718/adblock2
 ! Licence: https://github.com/Yuki2718/adblock2/blob/main/LICENSE.md
-! Version: 20261207
+! Version: 20261213
 
 ! ---------- Ads general ----------
 .com/ipp.js?id=$third-party
@@ -213,7 +213,7 @@ taoruseitai.com,towelstretches.com##div[style$="border: 3px solid #EDEDED; borde
 @@||hyogo.ie-t.net^$generichide
 ||adm.shinobi.jp^$script,redirect=noopjs,domain=bus-location.1507t.xyz
 ||tandess.com/music/files/detectAdblock.js
-bus-location.1507t.xyz#@#.ad-area:not(.text-ad)
+bus-location.1507t.xyz#@#.ad-area:not(.ad-box, .text-ad)
 bus-location.1507t.xyz#$#div[id]:empty { height: 1px !important; width 1px !important; position: fixed !important; z-index: 2147483647 !important; }
 bus-location.1507t.xyz#$#div[id]:has(> script[src^="https://adm.shinobi.jp"]) { height: 1px !important; width 1px !important; position: fixed !important; z-index: 2147483647 !important; }
 daido-h-ict.com#%#//scriptlet('prevent-element-src-loading', 'script', 'adsbygoogle')

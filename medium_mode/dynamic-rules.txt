@@ -635,6 +635,8 @@ chatgpt.com cdn.platform.openai.com * noop
 chicagotribune.com tribdss.com * noop
 chrome.en.softonic.com sftcdn.net * noop
 claude.ai assets-proxy.anthropic.com * noop
+claude.ai claudemcpcontent.com * noop
+claude.ai frame.claudeusercontent.com * noop
 cmt3.research.microsoft.com client.hip.live.com * noop
 cnn.com cnn.io * noop
 colada365.app cdn.colada365.com * noop

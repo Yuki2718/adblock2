@@ -2,7 +2,7 @@
 ! Expires: 4 days
 ! Homepage: https://github.com/Yuki2718/adblock2
 ! Licence: https://github.com/Yuki2718/adblock2/blob/main/LICENSE.md
-! Version: 20261207
+! Version: 20261222
 
 ! ---------- Ads general ----------
 -960x60.gif|$image,third-party,domain=~edu|~gov|~jp
@@ -447,6 +447,8 @@ tsukinata.com##.entry-content > center:has(> .adsbygoogle)
 tsukinata.com##div[id^="tsuki-"][style]
 twi55.com##.l-sidebar > .widget_custom_html
 twi55.com##.postCta
+twitter-kentei-2026.pages.dev###dock
+twitter-kentei-2026.pages.dev###resultAd
 twitter.macdrivelove.com###text1 > p > span.lbg[style="font-size:12px"]
 union-company.jp##body > div[class^="flowting"]
 upcom.sakura.ne.jp##div[style$="width:280px;margin:0px;padding:5px;text-align:center;overflow:hidden;"]
@@ -692,6 +694,7 @@ reffect.co.jp#$##header[style="min-height:440px;"] { min-height: 0 !important; }
 ! ---------- JS: too few visitors ----------
 anianierosuki.work#%#//scriptlet('prevent-window-open')
 kotoland.com#%#//scriptlet('prevent-addEventListener', 'DOMContentLoaded', 'adsData')
+twitter-kentei-2026.pages.dev#%#//scriptlet('adjust-setTimeout', 'step')
 xn--lovn0do0e.com#%#//scriptlet('href-sanitizer', 'a[href*="ck.jp.ap.valuecommerce.com/servlet/referral?"][href*="&vc_url="]', '?vc_url')
 xn--lovn0do0e.com#%#//scriptlet('href-sanitizer', 'a[href*="hb.afl.rakuten.co.jp/"][href*="pc="]', '?pc')
 xn--lovn0do0e.com#%#//scriptlet('href-sanitizer', 'a[href^="https://affiliate.suruga-ya.jp/modules/af/af_jump.php?"]', '?goods_url')

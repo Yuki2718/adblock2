@@ -2,7 +2,7 @@
 ! Expires: 4 days
 ! Homepage: https://github.com/Yuki2718/adblock2
 ! Licence: https://github.com/Yuki2718/adblock2/blob/main/LICENSE.md
-! Version: 20261222
+! Version: 20261224
 
 ! ---------- Ads general ----------
 -960x60.gif|$image,third-party,domain=~edu|~gov|~jp
@@ -395,6 +395,7 @@ psych0h3ad.tech##.hatena-module-html:has(> div.hatena-module-body > a[href^="htt
 psychicreader.jp###cta-popup-fade
 quallia-style.com##.veu_contentAddSection
 quallia-style.com##.widget_text > div > center > script[src$="/rakuten_widget.js"]:upward(3)
+rakugakimatch.online###rmNativeAd
 rancolle.com###top_image_box > aside > .amazon_link
 rancolle.com##.ad_artbox
 rancolle.com##.follow_region > .pc_only[style="margin-bottom:10px;"]

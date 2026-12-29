@@ -2,7 +2,7 @@
 ! Expires: 4 days
 ! Homepage: https://github.com/Yuki2718/adblock2
 ! Licence: https://github.com/Yuki2718/adblock2/blob/main/LICENSE.md
-! Version: 20261227
+! Version: 20261229
 
 ! ---------- Ads general ----------
 .com/ipp.js?id=$third-party
@@ -131,6 +131,7 @@
 ##[data-ad-manager-id]:not([style$="left: -10000px !important; top: -1000px !important;"]):not(.adsbygoogle)
 
 ! ---------- Cosmetic specific: too few visitors ----------
+shikisai-test.pages.dev###adpair
 taoruseitai.com,towelstretches.com###main-contents > center > div[style^="width: 30"]
 taoruseitai.com,towelstretches.com##.widget_custom_html
 taoruseitai.com,towelstretches.com##a[href^="https://af-next.com/link.php"]
